@@ -7,7 +7,7 @@ I am a Computer Science student at Northeastern University intersted in front-en
 - Tools: Git, GitHub, Figma
 
 ## Notable Projects
-- MixMatch — a React-based closet management web app
+- MixMatch: React Closet Management
 
 
 <!--
