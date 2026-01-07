@@ -1,4 +1,4 @@
-## Hi there 👋 I am Anjai Ahuja
+## Hi there 👋 I am Anjali Ahuja
 I am a Computer Science student at Northeastern University intersted in front-end development and UI / UX Design. 
 
 ## Technologies and Tools
