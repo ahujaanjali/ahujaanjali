@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi there 👋 I am Anjai Ahuja
+I am a Computer Science student at Northeastern University intersted in front-end development and UI / UX Design. 
+
+## Technologies and Tools
+- Languages: JavaScript, Python, DrRacket
+- Frameworks & Technologies: React, Tailwind CSS, Supabase, Linux, JSX
+- Tools: Git, GitHub, Figma
+
+## Notable Projects
+- MixMatch — a React-based closet management web app
+
 
 <!--
 **ahujaanjali/ahujaanjali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
