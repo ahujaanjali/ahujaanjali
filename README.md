@@ -9,6 +9,10 @@ I am a Computer Science student at Northeastern University intersted in front-en
 ## Notable Projects
 - MixMatch: React Closet Management
 
+## Let's Connect!
+- Github : https://github.com/ahujaanjali
+- LinkedIn : https://www.linkedin.com/in/anjali-ahuja-476472353/
+- Email : ahuja.anj@northeastern.edu
 
 <!--
 **ahujaanjali/ahujaanjali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
