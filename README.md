@@ -6,9 +6,11 @@ I'm a Computer Science student at Northeastern University (Khoury College) conce
 - **Microsoft Cloud Developer & AI Co-op**, Coverys (July–Dec 2026)
 
 ## Technologies and Tools
-- **Languages:** Python, Java, JavaScript, DrRacket
-- **Frameworks & Technologies:** React, Tailwind CSS, Supabase, Linux
-- **Tools:** Git, GitHub, Figma
+- **Languages:** Python, Java, JavaScript, Dr. Racket, HTML, Bash
+- **Frameworks & Technologies:** React, JSX, Tailwind CSS, Node.js, FastAPI, Supabase, JavaFX, JUnit 5, Linux
+- **Machine Learning & Data Science:** PyTorch, Hugging Face, Google Gemini API, Pandas, NumPy, SymPy
+- **ML Concepts:** CNNs, linear & logistic regression, hidden Markov models, reinforcement learning (Q-learning, MDPs)
+- **Tools:** Git/GitHub, VS Code, Gradle, Jira, Figma, PyLint
 
 ## Notable Projects
 - **[Chomp](https://github.com/ahujaanjali/Chomp):** Reinforcement learning vs. minimax agents for the game Chomp, compared across compute budgets
