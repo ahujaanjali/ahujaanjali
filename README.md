@@ -12,7 +12,7 @@ I'm a Computer Science student at Northeastern University (Khoury College) conce
 
 ## Notable Projects
 - **[Chomp](https://github.com/ahujaanjali/Chomp):** Reinforcement learning vs. minimax agents for the game Chomp, compared across compute budgets
-- **[MixMatch](https://github.com/ahujaanjali/mixmatch):** React virtual closet app to organize, match, and plan outfits (in progress)
+- **[MixMatch](https://github.com/ahujaanjali/mixmatch):** In progress AI-powered closet app with automatic item analysis and cropping, plus an outfit matching model trained on real outfits (0.83 AUC)
 
 ## Let's Connect!
 - LinkedIn: [linkedin.com/in/anjali-ahuja-476472353](https://www.linkedin.com/in/anjali-ahuja-476472353/)
